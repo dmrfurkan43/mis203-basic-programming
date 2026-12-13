@@ -117,3 +117,53 @@ This project is a simple restaurant order system written in Python. Users can ch
 
 ### AI Tool Used
 OpenAI ChatGPT
+
+
+
+
+## Week 08: Campus Cafe Order Desk
+
+### Project Description
+
+This project is a simple cafe ordering system written in Python. It allows users to view the menu, place orders, check order history, and generate sales reports. The program also updates product stock and saves data in text files.
+
+### Run the program
+
+With Python 3 installed, open a terminal in this repository's main folder and run:
+
+```sh
+python week08/main.py
+```
+
+### Features
+
+- Displays all products in the cafe menu.
+- Allows customers to place orders.
+- Checks product codes and available stock.
+- Calculates subtotals, discounts, and final prices.
+- Applies a 10% discount on orders of 300 TRY or more.
+- Saves orders and updates product stock.
+- Displays previous orders.
+- Generates sales reports.
+
+### AI assistance
+
+**AI Tool Used:** OpenAI ChatGPT
+
+**Prompt Used:**
+
+> Help me with my Campus Cafe Order Desk homework, especially the main.py file and checking the code.
+
+**What did you change?**
+
+I used suggestions to complete and check parts of the program. I also tested the program with different inputs.
+
+### Tests
+
+1. **Menu Test:** Entered `menu`. The program displayed all 6 products correctly.
+2. **Discount Test:** Created an order with a subtotal of 300 TRY. The program applied a 10% discount and calculated the total as 270 TRY.
+3. **File Test:** Created an order, restarted the program, and checked that the order history and updated stock were saved.
+
+### Why three files?
+
+`main.py` manages the program and user input. `cafe.py` contains the classes and their methods. `storage.py` handles reading and writing text files. Using three files makes the program easier to understand and organize.
